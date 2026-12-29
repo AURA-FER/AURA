@@ -1,0 +1,28 @@
+aura: {}
+erm: {model.tokens: false, style.enabled: false, loss.au: 0, loss.anc: 0, loss.kc: 0, loss.inv: 0}
+aura_swad: {swad.enabled: true}
+
+row2_au: {model.graph: none, style.enabled: false, loss.anc: 0, loss.kc: 0, loss.inv: 0}
+row3_anchor: {model.graph: none, style.enabled: false, loss.kc: 0, loss.inv: 0}
+row4_graph: {style.enabled: false, loss.kc: 0, loss.inv: 0}
+row5_consistency: {style.enabled: false, loss.inv: 0}
+row6_style: {loss.inv: 0}
+row8_no_anchor: {loss.anc: 0}
+row9_no_graph: {model.graph: none}
+
+prior_none: {model.graph: learned, loss.kc: 0}
+prior_shuffled: {prior.shuffle: true}
+prior_facs: {prior.rho: 1.0}
+prior_data: {prior.rho: 0.0}
+prior_uniform: {prior.uniform: true}
+prior_binary: {prior.cooccurrence_weight: 0.0}
+prior_quarter: {prior.cooccurrence_weight: 0.25}
+prior_three_quarters: {prior.cooccurrence_weight: 0.75}
+prior_rafau: {prior.empirical: data/rafau/prior.npz}
+
+align_mmd: {invariance.form: mmd}
+align_class: {invariance.form: class}
+
+detector_openface: {data.detector: openface}
+detector_jaanet: {data.detector: jaanet}
+detector_disjoint: {data.detector: opengraphau_disjoint}

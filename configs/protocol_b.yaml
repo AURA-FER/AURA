@@ -1,0 +1,8 @@
+base: base.yaml
+protocol: protocol_b
+data:
+  sources: [rafdb]
+  targets: [ckplus, jaffe, sfew, fer2013, expw]
+model:
+  backbone: resnet50
+  weights: weights/resnet50_msceleb.pth

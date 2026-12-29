@@ -1,0 +1,4 @@
+base: base.yaml
+protocol: protocol_a
+data:
+  targets: [rafdb, ferplus, affectnet, sfew, mma]

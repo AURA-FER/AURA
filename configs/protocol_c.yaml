@@ -1,0 +1,7 @@
+base: base.yaml
+protocol: protocol_c
+data:
+  domains: [rafdb, ferplus, affectnet, sfew]
+  batch_size: 72
+  max_train:
+    affectnet: 30000
